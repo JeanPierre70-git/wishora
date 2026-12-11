@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Créez de jolies cartes personnalisées pour toutes les occasions avec Wishora.">
+  <title>Wishora — Chaque occasion mérite de beaux mots</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#17243b">
+  <meta property="og:type" content="website"><meta property="og:title" content="Wishora — Chaque occasion mérite de beaux mots">
+  <meta property="og:description" content="Créez, personnalisez et partagez de jolies cartes de vœux gratuites.">
+  <link rel="icon" type="image/svg+xml" href="assets/wishora-logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("wishora-theme")||"light"}catch(e){}</script>
+</head>
+<body>
+<div class="wishora-floating-background" aria-hidden="true">
+  <span class="wishora-float float-card">✉</span>
+  <span class="wishora-float float-star">✦</span>
+  <span class="wishora-float float-heart">♡</span>
+  <span class="wishora-float float-sparkle">✧</span>
+  <span class="wishora-float float-gift">▧</span>
+  <span class="wishora-float float-star float-star-two">✦</span>
+  <span class="wishora-float float-card float-card-two">✉</span>
+  <span class="wishora-float float-heart float-heart-two">♡</span>
+  <span class="wishora-float float-sparkle float-sparkle-two">✧</span>
+</div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/wishora-logo.svg" alt="" class="brand-logo"><span class="brand-name">Wishora<span>.</span></span></a>
+    <nav class="main-nav">
+      <a class="active" href="index.html" data-fr="Accueil" data-en="Home">Accueil</a>
+      <a href="#how" data-fr="Comment ça marche" data-en="How it works">Comment ça marche</a><a href="#features" data-fr="Atouts" data-en="Why Wishora">Atouts</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-switch" id="themeToggle" type="button" aria-label="Activer le mode sombre">Mode sombre</button><button class="language-switch" id="languageToggle" type="button" aria-label="Change language">EN</button>
+      <a class="button button-small button-gold" href="#categories" data-fr="Créer une carte" data-en="Create a card">Créer une carte</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow" data-fr="DES MOTS QUI RAPPROCHENT" data-en="WORDS THAT BRING US CLOSER">DES MOTS QUI RAPPROCHENT</span>
+        <h1 data-fr="Chaque occasion mérite <em>de beaux mots.</em>" data-en="Every occasion deserves <em>beautiful words.</em>">Chaque occasion mérite <em>de beaux mots.</em></h1>
+        <p data-fr="Créez une carte unique, ajoutez votre message et partagez une attention qui fera plaisir." data-en="Create a unique card, add your message and share a thoughtful surprise.">Créez une carte unique, ajoutez votre message et partagez une attention qui fera plaisir.</p>
+        <a class="button button-gold" href="#categories"><span data-fr="Créer ma carte" data-en="Create my card">Créer ma carte</span><span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="sparkle">✦</span><span data-fr="Gratuit · Simple · Personnalisable" data-en="Free · Simple · Personalizable">Gratuit · Simple · Personnalisable</span></div>
+      </div>
+      <div class="hero-art" aria-label="Exemple de carte de vœux">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="sample-card">
+          <div class="sample-card-top">A LITTLE NOTE FOR YOU</div>
+          <div class="sample-flower">✳</div>
+          <div class="sample-title">Just for<br><i>you</i></div>
+          <div class="sample-line"></div>
+          <div class="sample-card-bottom">WITH LOVE · WISHORA</div>
+        </div>
+        <span class="floating-star star-a">✦</span><span class="floating-star star-b">✧</span>
+      </div>
+    </section>
+
+    <section class="categories section-wrap" id="categories">
+      <div class="section-heading">
+        <span class="eyebrow" data-fr="À VOUS DE CHOISIR" data-en="PICK YOUR OCCASION">À VOUS DE CHOISIR</span>
+        <h2 data-fr="Quelle est l'occasion ?" data-en="What's the occasion?">Quelle est l'occasion ?</h2>
+        <p data-fr="Choisissez un événement pour commencer votre création." data-en="Choose an occasion to start creating your card.">Choisissez un événement pour commencer votre création.</p>
+      </div>
+      <div class="category-grid" id="categoryGrid">
+        <button class="category-card" data-category="anniversaire"><strong data-fr="Anniversaire" data-en="Birthday">Anniversaire</strong><small data-fr="Célébrer une personne" data-en="Celebrate someone">Célébrer une personne</small><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="mariage"><strong data-fr="Mariage" data-en="Wedding">Mariage</strong><small data-fr="Féliciter les mariés" data-en="Congratulate the couple">Féliciter les mariés</small><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="noel"><strong data-fr="Noël" data-en="Christmas">Noël</strong><small data-fr="Partager la magie des fêtes" data-en="Share the holiday spirit">Partager la magie des fêtes</small><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="nouvel-an"><strong data-fr="Nouvel An" data-en="New Year">Nouvel An</strong><small data-fr="Souhaiter une belle année" data-en="Wish a wonderful year">Souhaiter une belle année</small><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="naissance"><strong data-fr="Naissance" data-en="Birth">Naissance</strong><small data-fr="Célébrer une arrivée" data-en="Celebrate a new arrival">Célébrer une arrivée</small><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="reussite"><strong data-fr="Réussite" data-en="Achievement">Réussite</strong><small data-fr="Féliciter pour un succès" data-en="Celebrate an achievement">Féliciter pour un succès</small><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="saint-valentin"><strong data-fr="Saint-Valentin" data-en="Valentine's Day">Saint-Valentin</strong><small data-fr="Dire ce que l'on ressent" data-en="Share how you feel">Dire ce que l'on ressent</small><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="remerciement"><strong data-fr="Remerciement" data-en="Thank you">Remerciement</strong><small data-fr="Exprimer sa gratitude" data-en="Show your gratitude">Exprimer sa gratitude</small><span class="category-arrow">↗</span></button>
+        <button class="category-card category-other" data-category="autre"><strong data-fr="Autre occasion" data-en="Other occasion">Autre occasion</strong><small data-fr="À vous d'imaginer" data-en="Make it your own">À vous d'imaginer</small><span class="category-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <span class="eyebrow" data-fr="EN TROIS PETITES ÉTAPES" data-en="THREE SIMPLE STEPS">EN TROIS PETITES ÉTAPES</span>
+          <h2 data-fr="Simple comme un sourire." data-en="As simple as a smile.">Simple comme un sourire.</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step"><span>01</span><div class="step-icon">▧</div><h3 data-fr="Choisissez" data-en="Choose">Choisissez</h3><p data-fr="Sélectionnez votre occasion et un modèle qui vous ressemble." data-en="Select your occasion and a design you love.">Sélectionnez votre occasion et un modèle qui vous ressemble.</p></article>
+          <article class="step"><span>02</span><div class="step-icon">✎</div><h3 data-fr="Personnalisez" data-en="Personalize">Personnalisez</h3><p data-fr="Ajoutez les prénoms, votre message et vos couleurs." data-en="Add names, your message and your colors.">Ajoutez les prénoms, votre message et vos couleurs.</p></article>
+          <article class="step"><span>03</span><div class="step-icon">↗</div><h3 data-fr="Partagez" data-en="Share">Partagez</h3><p data-fr="Téléchargez votre carte ou envoyez-la à vos proches." data-en="Download your card or send it to someone special.">Téléchargez votre carte ou envoyez-la à vos proches.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="features section-wrap" id="features">
+      <div class="section-heading">
+        <span class="eyebrow" data-fr="POURQUOI WISHORA" data-en="WHY WISHORA">POURQUOI WISHORA</span>
+        <h2 data-fr="Tout pour une carte qui vous ressemble." data-en="Everything for a card that feels like you.">Tout pour une carte qui vous ressemble.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature"><div class="step-icon">✎</div><h3 data-fr="Messages inspirés" data-en="Inspired messages">Messages inspirés</h3><p data-fr="Des suggestions en français et en anglais pour chaque occasion, modifiables à volonté." data-en="Suggestions in French and English for every occasion, fully editable.">Des suggestions en français et en anglais pour chaque occasion, modifiables à volonté.</p></article>
+        <article class="feature"><div class="step-icon">▧</div><h3 data-fr="Six modèles élégants" data-en="Six elegant designs">Six modèles élégants</h3><p data-fr="Classique, délicat, moderne… et des couleurs adaptées automatiquement à l'occasion." data-en="Classic, delicate, modern… with colors that adapt to the occasion.">Classique, délicat, moderne… et des couleurs adaptées automatiquement à l'occasion.</p></article>
+        <article class="feature"><div class="step-icon">✧</div><h3 data-fr="Votre photo, à votre façon" data-en="Your photo, your way">Votre photo, à votre façon</h3><p data-fr="Ajoutez une photo, zoomez, déplacez-la du doigt ou à la souris." data-en="Add a photo, zoom, and drag it with your finger or mouse.">Ajoutez une photo, zoomez, déplacez-la du doigt ou à la souris.</p></article>
+        <article class="feature"><div class="step-icon">🔒</div><h3 data-fr="Privé par conception" data-en="Private by design">Privé par conception</h3><p data-fr="Tout se passe dans votre navigateur : vos photos et vos messages ne sont jamais envoyés à un serveur." data-en="Everything happens in your browser: your photos and messages are never sent to a server.">Tout se passe dans votre navigateur : vos photos et vos messages ne sont jamais envoyés à un serveur.</p></article>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="section-wrap faq-wrap">
+        <div class="section-heading"><span class="eyebrow">FAQ</span><h2 data-fr="Questions fréquentes" data-en="Frequently asked questions">Questions fréquentes</h2></div>
+        <details><summary data-fr="Wishora est-il vraiment gratuit ?" data-en="Is Wishora really free?">Wishora est-il vraiment gratuit ?</summary><p data-fr="Oui. Aucun compte, aucun abonnement : vous créez et téléchargez vos cartes librement." data-en="Yes. No account, no subscription: create and download your cards freely.">Oui. Aucun compte, aucun abonnement : vous créez et téléchargez vos cartes librement.</p></details>
+        <details><summary data-fr="Mes photos sont-elles enregistrées ?" data-en="Are my photos stored?">Mes photos sont-elles enregistrées ?</summary><p data-fr="Non. La photo reste dans votre navigateur le temps de la création. Seuls vos textes et couleurs sont gardés en brouillon sur votre appareil." data-en="No. The photo stays in your browser while you work. Only your text and colors are kept as a draft on your device.">Non. La photo reste dans votre navigateur le temps de la création. Seuls vos textes et couleurs sont gardés en brouillon sur votre appareil.</p></details>
+        <details><summary data-fr="Comment envoyer ma carte ?" data-en="How do I send my card?">Comment envoyer ma carte ?</summary><p data-fr="Utilisez « Partager » pour l'envoyer directement (WhatsApp, e-mail…) ou téléchargez le PNG pour le joindre à votre message." data-en="Use “Share” to send it directly (WhatsApp, email…) or download the PNG to attach it to your message.">Utilisez « Partager » pour l'envoyer directement (WhatsApp, e-mail…) ou téléchargez le PNG pour le joindre à votre message.</p></details>
+        <details><summary data-fr="Puis-je l'utiliser sur téléphone ?" data-en="Can I use it on my phone?">Puis-je l'utiliser sur téléphone ?</summary><p data-fr="Oui, le site est pensé pour mobile, tablette et ordinateur, en mode clair ou sombre." data-en="Yes, the site is designed for mobile, tablet and desktop, in light or dark mode.">Oui, le site est pensé pour mobile, tablette et ordinateur, en mode clair ou sombre.</p></details>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <h2 data-fr="Prêt à faire plaisir ?" data-en="Ready to make someone smile?">Prêt à faire plaisir ?</h2>
+      <a class="button button-gold" href="#categories" data-fr="Créer ma carte" data-en="Create my card">Créer ma carte</a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html"><img src="assets/wishora-logo.svg" alt="" class="brand-logo"><span class="brand-name">Wishora<span>.</span></span></a><p data-fr="Chaque occasion mérite de beaux mots." data-en="Every occasion deserves beautiful words.">Chaque occasion mérite de beaux mots.</p><small>© <span id="currentYear"></span> Wishora</small></footer>
+  <script src="js/home.js"></script>
+</body>
+</html>

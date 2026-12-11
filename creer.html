@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personnalisez votre carte avec Wishora.">
+  <title>Créer ma carte — Wishora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#17243b">
+  <meta property="og:type" content="website"><meta property="og:title" content="Créer ma carte — Wishora">
+  <meta property="og:description" content="Créez, personnalisez et partagez de jolies cartes de vœux gratuites.">
+  <link rel="icon" type="image/svg+xml" href="assets/wishora-logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("wishora-theme")||"light"}catch(e){}</script>
+</head>
+<body class="creator-body">
+  <header class="site-header creator-header">
+    <a class="brand" href="index.html"><img src="assets/wishora-logo.svg" alt="" class="brand-logo"><span class="brand-name">Wishora<span>.</span></span></a>
+    <a class="back-link" href="index.html">← <span data-fr="Retour à l'accueil" data-en="Back home">Retour à l'accueil</span></a>
+    <div class="header-actions"><button class="theme-switch" id="themeToggle" type="button" aria-label="Activer le mode sombre">Mode sombre</button><button class="language-switch" id="languageToggle" type="button">EN</button></div>
+  </header>
+
+  <main class="creator-wrap">
+    <div class="creator-intro">
+      <span class="eyebrow" data-fr="VOTRE PETITE ATTENTION COMMENCE ICI" data-en="YOUR THOUGHTFUL GESTURE STARTS HERE">VOTRE PETITE ATTENTION COMMENCE ICI</span>
+      <h1 id="creatorTitle">Créons votre <em>carte.</em></h1>
+      <p data-fr="Quelques détails suffisent pour créer une attention unique." data-en="A few details are all it takes to create something special.">Quelques détails suffisent pour créer une attention unique.</p>
+    </div>
+
+    <div class="creator-layout">
+      <section class="editor-panel">
+        <div class="panel-section">
+          <div class="panel-title"><span class="number">01</span><div><h2 data-fr="L'occasion et les prénoms" data-en="Occasion and names">L'occasion et les prénoms</h2><p data-fr="À qui souhaitez-vous faire plaisir ?" data-en="Who would you like to surprise?">À qui souhaitez-vous faire plaisir ?</p></div></div>
+          <label for="category" data-fr="Catégorie" data-en="Occasion">Catégorie</label>
+          <select id="category">
+            <option value="anniversaire">Anniversaire / Birthday</option>
+            <option value="mariage">Mariage / Wedding</option>
+            <option value="noel">Noël / Christmas</option>
+            <option value="nouvel-an">Nouvel An / New Year</option>
+            <option value="naissance">Naissance / Birth</option>
+            <option value="reussite">Réussite / Achievement</option>
+            <option value="saint-valentin">Saint-Valentin / Valentine's Day</option>
+            <option value="remerciement">Remerciement / Thank you</option>
+            <option value="autre">Autre / Other</option>
+          </select>
+          <div class="form-two">
+            <div><label for="sender" data-fr="Votre nom" data-en="Your name">Votre nom</label><input id="sender" type="text" maxlength="45" placeholder="Ex. : Amina"></div>
+            <div><label for="recipient" data-fr="Nom du destinataire" data-en="Recipient's name">Nom du destinataire</label><input id="recipient" type="text" maxlength="45" placeholder="Ex. : David"></div>
+          </div>
+          <div id="yearField" class="field-hidden"><label for="eventYear" data-fr="Année (facultatif)" data-en="Year (optional)">Année (facultatif)</label><select id="eventYear"></select></div>
+          <div id="otherField" class="field-hidden"><label for="otherEvent" data-fr="Précisez l'occasion" data-en="Specify the occasion">Précisez l'occasion</label><input id="otherEvent" maxlength="50" placeholder="Ex. : Promotion, départ..."></div>
+        </div>
+
+        <div class="panel-section">
+          <div class="panel-title"><span class="number">02</span><div><h2 data-fr="Votre message" data-en="Your message">Votre message</h2><p data-fr="Choisissez une suggestion ou écrivez le vôtre." data-en="Choose a suggestion or write your own.">Choisissez une suggestion ou écrivez le vôtre.</p></div></div>
+          <label for="suggestions" data-fr="Messages suggérés" data-en="Suggested messages">Messages suggérés</label>
+          <select id="suggestions"><option value="" data-fr="Choisir un message..." data-en="Choose a message...">Choisir un message...</option></select>
+          <label for="message" data-fr="Message personnalisé" data-en="Custom message">Message personnalisé</label>
+          <textarea id="message" rows="4" maxlength="350" placeholder="Écrivez quelques mots qui viennent du cœur..."></textarea>
+          <div class="char-count"><span id="charCount">0</span>/350</div>
+        </div>
+
+        <div class="panel-section">
+          <div class="panel-title"><span class="number">03</span><div><h2 data-fr="Le style de votre carte" data-en="Your card's style">Le style de votre carte</h2><p data-fr="Choisissez un modèle et vos couleurs." data-en="Choose a design and your colors.">Choisissez un modèle et vos couleurs.</p></div></div>
+          <label data-fr="Modèle" data-en="Design">Modèle</label>
+          <div class="template-grid" id="templateGrid">
+            <button type="button" class="template-option selected" data-template="classic"><span class="mini-card mini-classic"><b>Wish</b><i>for you</i></span><small data-fr="Classique" data-en="Classic">Classique</small></button>
+            <button type="button" class="template-option" data-template="floral"><span class="mini-card mini-floral"><b>With love</b><i>—</i></span><small data-fr="Délicat" data-en="Delicate">Délicat</small></button>
+            <button type="button" class="template-option" data-template="minimal"><span class="mini-card mini-minimal"><b>A little</b><i>celebration</i></span><small data-fr="Minimaliste" data-en="Minimal">Minimaliste</small></button>
+            <button type="button" class="template-option" data-template="modern"><span class="mini-card mini-modern"><b>Celebrate</b><i>today</i></span><small data-fr="Moderne" data-en="Modern">Moderne</small></button>
+            <button type="button" class="template-option" data-template="frame"><span class="mini-card mini-frame"><b>For you</b><i>with care</i></span><small data-fr="Encadré" data-en="Framed">Encadré</small></button>
+            <button type="button" class="template-option" data-template="soft"><span class="mini-card mini-soft"><b>Dear</b><i>you</i></span><small data-fr="Pastel" data-en="Pastel">Pastel</small></button>
+          </div>
+          <div class="color-controls">
+            <div><label for="textColor" data-fr="Couleur du texte" data-en="Text color">Couleur du texte</label><input id="textColor" type="color" value="#fff8e9"></div>
+            <div><label for="backgroundColor" data-fr="Couleur du fond" data-en="Background color">Couleur du fond</label><input id="backgroundColor" type="color" value="#17243b"></div>
+          </div>
+          <label for="photoUpload" data-fr="Ajouter une photo (facultatif)" data-en="Add a photo (optional)">Ajouter une photo (facultatif)</label>
+          <input id="photoUpload" type="file" accept="image/png,image/jpeg,image/webp">
+          <small class="field-hint" data-fr="Formats JPG, PNG ou WebP. Faites glisser la photo dans l'aperçu ou réglez son zoom et sa position." data-en="JPG, PNG or WebP. Drag the photo in the preview or adjust its zoom and position.">Formats JPG, PNG ou WebP. Faites glisser la photo dans l'aperçu ou réglez son zoom et sa position.</small>
+          <div id="photoControls" class="photo-controls field-hidden">
+            <button type="button" class="text-button" id="clearPhoto" data-fr="Retirer la photo" data-en="Remove photo">Retirer la photo</button>
+            <div><label for="photoZoom" data-fr="Zoom de la photo" data-en="Photo zoom">Zoom de la photo</label><input id="photoZoom" type="range" min="100" max="250" value="100"></div>
+            <div><label for="photoX" data-fr="Position horizontale" data-en="Horizontal position">Position horizontale</label><input id="photoX" type="range" min="0" max="100" value="50"></div>
+            <div><label for="photoY" data-fr="Position verticale" data-en="Vertical position">Position verticale</label><input id="photoY" type="range" min="0" max="100" value="50"></div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="preview-column">
+        <div class="preview-sticky">
+          <div class="preview-heading"><div><span class="eyebrow" data-fr="EN DIRECT" data-en="LIVE PREVIEW">EN DIRECT</span><h2 data-fr="Votre aperçu" data-en="Your preview">Votre aperçu</h2></div><span class="live-dot"></span></div>
+          <div class="card-stage">
+            <article class="wish-card template-classic" id="wishCard">
+              <div class="card-decoration decoration-top">WISHORA</div>
+              <div class="card-photo-wrap" id="photoWrap"><img id="cardPhoto" alt="Photo ajoutée à la carte"></div>
+              <div class="card-category" id="cardCategory">UNE PENSÉE POUR TOI</div>
+              <div class="card-main-title" id="cardTitle">Pour toi,<br><em>David</em></div>
+              <div class="card-divider"></div>
+              <p class="card-message" id="cardMessage">Que cette journée soit remplie de bonheur, de rires et de beaux souvenirs.</p>
+              <div class="card-signature" id="cardSignature">Avec affection, Amina</div>
+              <div class="card-decoration decoration-bottom">WITH CARE</div>
+              <div class="card-year" id="cardYear"></div>
+            </article>
+          </div>
+          <p class="preview-tip" data-fr="Votre carte se met à jour automatiquement pendant la personnalisation." data-en="Your card updates automatically as you customize it.">Votre carte se met à jour automatiquement pendant la personnalisation.</p>
+          <div class="preview-actions">
+            <button class="button button-gold button-full" id="downloadBtn" type="button">↓ <span data-fr="Télécharger en PNG" data-en="Download as PNG">Télécharger en PNG</span></button>
+            <button class="button button-outline button-full" id="shareBtn" type="button"><span data-fr="Partager ma carte" data-en="Share my card">Partager ma carte</span></button>
+            <p class="status-message" id="statusMessage" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer creator-footer"><a class="brand" href="index.html"><img src="assets/wishora-logo.svg" alt="" class="brand-logo"><span class="brand-name">Wishora<span>.</span></span></a><p data-fr="Chaque occasion mérite de beaux mots." data-en="Every occasion deserves beautiful words.">Chaque occasion mérite de beaux mots.</p><small>© <span id="currentYear"></span> Wishora</small></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="js/messages.js"></script>
+  <script src="js/creator.js"></script>
+</body>
+</html>
